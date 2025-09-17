@@ -1,5 +1,9 @@
 # 💫 About Me:
-- 💼 Full Stack Developer @ **CoalesceFlow Pvt. Ltd.**  <br>- 🌱 Currently learning **DSA (Striver’s Sheet)** & **Docker**  <br>- 🛠 Experienced in **React.js, Node.js, Express.js, MongoDB, MySQL, Docker**  <br>- 📚 Pursuing **MCA** at SIBAR, Pune (2023–2025)  <br>- 🎯 Passionate about building scalable applications and solving real-world problems
+- 💼 Full Stack Developer @ **CoalesceFlow Pvt. Ltd.**
+- 🌱 Currently learning **DSA (Striver’s Sheet)** & **Docker**
+- 🛠 Experienced in **React.js, Node.js, Express.js, MongoDB, MySQL, Docker**
+- 📚 Pursuing **MCA** at SIBAR, Pune (2023–2025)
+- 🎯 Passionate about building scalable applications and solving real-world problems
 
 
 ## 🌐 Socials:
